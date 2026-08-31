@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand — matches the MDL blueprint-and-copper identity */
+  --color-brand-blue: #2568a8;
+  --color-brand-blue-dark: #123354;
+  --color-brand-blue-light: #eaf2f9;
+  --color-copper: #b5652d;
+  --color-copper-light: #d68a54;
+  --color-copper-pale: #f7ece2;
+  --color-ink: #10151b;
+  --color-paper: #f6f8fa;
+  --color-steel: #5b6b7c;
+  --color-steel-light: #e3e8ed;
+  --color-success: #1f7a52;
+  --color-success-pale: #e8f4ee;
+  --color-warning: #a9711f;
+  --color-warning-pale: #f7eee0;
+  --color-danger: #ab3b32;
+  --color-danger-pale: #f8e9e7;
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", monospace;
+}
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background: var(--color-copper-light);
+  color: var(--color-ink);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-copper);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
